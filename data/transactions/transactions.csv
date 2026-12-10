@@ -1,0 +1,901 @@
+transaction_id,customer_id,timestamp,amount_usd,merchant,payment_method,device,location,latitude,longitude,home_location,is_flagged_fraud,fraud_type
+TXN-000376,CUST-0015,2025-01-01T01:54:00,345.86,Amazon,wire_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000494,CUST-0049,2025-01-01T10:22:00,332.8,Netflix,ach_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000514,CUST-0038,2025-01-02T10:29:00,285.33,Amazon,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000160,CUST-0019,2025-01-02T15:47:00,175.11,DoorDash,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000612,CUST-0039,2025-01-02T17:23:00,79.49,DoorDash,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000610,CUST-0017,2025-01-03T00:33:00,327.08,Uber,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000366,CUST-0002,2025-01-04T08:13:00,20.73,DoorDash,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000681,CUST-0003,2025-01-04T08:26:00,92.91,Best Buy,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000131,CUST-0006,2025-01-04T08:34:00,53.82,Steam,wire_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000719,CUST-0011,2025-01-04T19:35:00,208.05,Netflix,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000575,CUST-0038,2025-01-04T23:45:00,32.1,Netflix,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000741,CUST-0001,2025-01-05T04:46:00,4516.53,Unknown Merchant LLC,gift_card,Unregistered Device,"Los Angeles, US",34.05,-118.24,"New York, US",True,card_testing
+TXN-000239,CUST-0045,2025-01-05T14:20:00,170.42,Best Buy,wire_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000552,CUST-0042,2025-01-06T07:02:00,55.51,Target,debit_card,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000327,CUST-0052,2025-01-06T10:41:00,48.2,Best Buy,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000688,CUST-0027,2025-01-07T05:29:00,238.17,Apple Store,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000678,CUST-0007,2025-01-07T19:39:00,110.41,Shell Gas,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000454,CUST-0044,2025-01-07T20:31:00,399.0,DoorDash,wire_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000362,CUST-0050,2025-01-07T21:56:00,124.15,Shell Gas,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000209,CUST-0016,2025-01-07T23:11:00,202.12,Netflix,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000118,CUST-0045,2025-01-08T01:20:00,319.48,Uber,ach_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000002,CUST-0038,2025-01-08T02:13:00,96.9,Amazon,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000420,CUST-0005,2025-01-09T09:01:00,130.89,Walmart,ach_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000646,CUST-0026,2025-01-09T09:38:00,1.54,QuickCash Wire,wire_transfer,Unknown Device,"New York, US",40.71,-74.01,"New York, US",True,location_mismatch
+TXN-000753,CUST-0052,2025-01-09T10:05:00,387.1,Target,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000234,CUST-0033,2025-01-10T04:45:00,2.89,QuickCash Wire,gift_card,Unregistered Device,"Chicago, US",41.88,-87.63,"London, UK",True,card_testing
+TXN-000134,CUST-0009,2025-01-10T09:31:00,1287.71,GlobalGiftCards,digital_wallet,Unknown Device,"Singapore, SG",1.35,103.82,"Chicago, US",True,card_testing
+TXN-000876,CUST-0002,2025-01-10T14:42:00,346.03,Netflix,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000707,CUST-0059,2025-01-10T20:08:00,195.19,Netflix,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000758,CUST-0034,2025-01-11T03:58:00,214.86,DoorDash,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000298,CUST-0058,2025-01-11T07:13:00,361.0,Apple Store,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000653,CUST-0004,2025-01-11T10:34:00,228.14,Netflix,debit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000586,CUST-0049,2025-01-11T15:23:00,250.16,Shell Gas,ach_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000546,CUST-0059,2025-01-12T01:41:00,133.01,Steam,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000635,CUST-0034,2025-01-12T04:11:00,350.03,Walmart,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000691,CUST-0025,2025-01-12T05:58:00,137.4,Target,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000286,CUST-0024,2025-01-12T18:55:00,92.4,Amazon,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000195,CUST-0025,2025-01-12T20:24:00,392.51,Amazon,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000697,CUST-0022,2025-01-13T03:26:00,397.53,Steam,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000397,CUST-0003,2025-01-13T05:59:00,231.68,Apple Store,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000191,CUST-0016,2025-01-13T07:26:00,257.39,Apple Store,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000470,CUST-0050,2025-01-13T19:03:00,266.48,Amazon,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000090,CUST-0029,2025-01-14T08:55:00,193.7,DoorDash,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000692,CUST-0012,2025-01-14T13:19:00,127.26,Steam,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000089,CUST-0018,2025-01-14T17:18:00,1.51,GlobalGiftCards,gift_card,Unregistered Device,"Los Angeles, US",34.05,-118.24,"London, UK",True,device_anomaly
+TXN-000515,CUST-0060,2025-01-14T20:39:00,338.04,Apple Store,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000700,CUST-0045,2025-01-15T03:36:00,293.24,Walmart,wire_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000010,CUST-0054,2025-01-15T07:52:00,17.68,DoorDash,ach_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000031,CUST-0013,2025-01-15T18:47:00,219.17,Amazon,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000696,CUST-0004,2025-01-15T20:22:00,19.5,Shell Gas,ach_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000400,CUST-0057,2025-01-16T02:17:00,156.29,Best Buy,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000385,CUST-0027,2025-01-16T04:45:00,115.53,Best Buy,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000796,CUST-0003,2025-01-16T08:08:00,48.89,Apple Store,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000638,CUST-0030,2025-01-16T11:35:00,298.67,Uber,credit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000387,CUST-0005,2025-01-16T13:42:00,385.87,Steam,ach_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000144,CUST-0042,2025-01-16T15:54:00,163.64,Apple Store,wire_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000442,CUST-0033,2025-01-17T09:45:00,205.18,Netflix,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000022,CUST-0008,2025-01-17T10:01:00,237.38,Shell Gas,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000452,CUST-0044,2025-01-17T10:17:00,258.03,Steam,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000212,CUST-0043,2025-01-17T17:34:00,119.69,Target,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000761,CUST-0044,2025-01-18T00:26:00,1.42,GlobalGiftCards,gift_card,Unregistered Device,"Moscow, RU",55.75,37.62,"London, UK",True,high_value_anomaly
+TXN-000615,CUST-0027,2025-01-18T05:08:00,119.39,Shell Gas,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000037,CUST-0060,2025-01-18T07:23:00,117.57,Netflix,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000580,CUST-0031,2025-01-18T12:40:00,316.52,Best Buy,ach_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000881,CUST-0038,2025-01-18T18:51:00,214.77,Best Buy,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000211,CUST-0008,2025-01-19T14:11:00,359.98,Walmart,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000845,CUST-0027,2025-01-20T03:52:00,56.84,Apple Store,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000303,CUST-0028,2025-01-20T10:38:00,308.76,DoorDash,ach_transfer,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000208,CUST-0024,2025-01-20T18:08:00,214.14,Uber,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000783,CUST-0002,2025-01-21T00:00:00,75.87,Shell Gas,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000601,CUST-0055,2025-01-21T05:21:00,95.15,Steam,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000188,CUST-0016,2025-01-21T11:14:00,16.13,Uber,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000246,CUST-0019,2025-01-21T11:59:00,179.74,Apple Store,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000848,CUST-0009,2025-01-21T13:44:00,306.39,Walmart,credit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000489,CUST-0026,2025-01-21T14:28:00,321.5,Walmart,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000426,CUST-0041,2025-01-21T15:54:00,50.63,Apple Store,wire_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000368,CUST-0018,2025-01-21T16:58:00,85.26,Netflix,ach_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000695,CUST-0030,2025-01-21T19:38:00,7.6,Steam,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000083,CUST-0034,2025-01-22T07:46:00,165.54,Best Buy,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000891,CUST-0004,2025-01-22T10:38:00,122.7,DoorDash,ach_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000801,CUST-0029,2025-01-22T17:48:00,9.91,Best Buy,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000333,CUST-0059,2025-01-22T21:08:00,128.71,Steam,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000875,CUST-0042,2025-01-22T22:04:00,348.23,Uber,debit_card,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000476,CUST-0001,2025-01-23T03:53:00,3211.44,CryptoExchangeX,gift_card,Unregistered Device,"Sao Paulo, BR",-23.55,-46.63,"New York, US",True,high_value_anomaly
+TXN-000722,CUST-0007,2025-01-23T13:25:00,75.7,Shell Gas,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000408,CUST-0012,2025-01-24T01:14:00,242.66,Netflix,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000762,CUST-0003,2025-01-24T01:38:00,3557.74,QuickCash Wire,gift_card,Unregistered Device,"Los Angeles, US",34.05,-118.24,"New York, US",True,card_testing
+TXN-000570,CUST-0041,2025-01-24T04:30:00,4688.62,GlobalGiftCards,wire_transfer,Unregistered Device,"Lagos, NG",6.52,3.38,"Chicago, US",True,card_testing
+TXN-000543,CUST-0030,2025-01-24T12:23:00,203.36,Shell Gas,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000892,CUST-0043,2025-01-24T12:53:00,291.07,Best Buy,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000102,CUST-0041,2025-01-24T15:22:00,166.3,Walmart,debit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000427,CUST-0058,2025-01-24T20:34:00,158.07,DoorDash,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000604,CUST-0011,2025-01-25T02:59:00,352.08,Amazon,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000853,CUST-0033,2025-01-26T18:48:00,10.52,Best Buy,ach_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000273,CUST-0016,2025-01-26T19:02:00,181.34,Best Buy,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000472,CUST-0020,2025-01-26T21:33:00,111.64,Target,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000844,CUST-0059,2025-01-27T06:09:00,203.84,Netflix,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000500,CUST-0047,2025-01-27T12:42:00,242.22,Netflix,wire_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000506,CUST-0052,2025-01-28T00:24:00,1410.37,GlobalGiftCards,digital_wallet,Unregistered Device,"Lagos, NG",6.52,3.38,"New York, US",True,location_mismatch
+TXN-000253,CUST-0020,2025-01-28T10:18:00,184.47,Netflix,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000767,CUST-0014,2025-01-28T14:45:00,107.3,Walmart,credit_card,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000687,CUST-0006,2025-01-29T05:49:00,236.25,Target,wire_transfer,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000738,CUST-0053,2025-01-29T09:55:00,17.32,Shell Gas,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000039,CUST-0057,2025-01-30T03:47:00,223.52,Steam,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000153,CUST-0055,2025-01-30T08:36:00,94.33,Netflix,credit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000332,CUST-0040,2025-01-30T11:22:00,338.98,Target,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000158,CUST-0014,2025-01-30T11:27:00,48.8,Apple Store,ach_transfer,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000520,CUST-0025,2025-01-30T12:16:00,218.39,Amazon,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000551,CUST-0052,2025-01-30T15:43:00,194.13,Shell Gas,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000578,CUST-0033,2025-01-30T16:16:00,351.06,Steam,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000391,CUST-0030,2025-01-31T02:10:00,324.0,Shell Gas,credit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000585,CUST-0010,2025-01-31T02:43:00,382.53,Shell Gas,credit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000652,CUST-0027,2025-01-31T07:47:00,262.85,Amazon,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000496,CUST-0040,2025-01-31T12:13:00,185.53,Uber,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000526,CUST-0002,2025-01-31T17:00:00,258.36,Walmart,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000106,CUST-0057,2025-02-01T00:40:00,245.5,Target,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000469,CUST-0038,2025-02-01T11:45:00,261.96,DoorDash,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000471,CUST-0027,2025-02-01T17:16:00,192.39,Best Buy,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000750,CUST-0019,2025-02-02T16:04:00,341.32,Steam,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000140,CUST-0055,2025-02-03T17:16:00,320.41,Amazon,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000560,CUST-0006,2025-02-03T19:34:00,331.87,Netflix,wire_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000035,CUST-0016,2025-02-03T21:41:00,123.5,Walmart,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000280,CUST-0027,2025-02-04T12:15:00,105.72,Walmart,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000071,CUST-0006,2025-02-04T14:11:00,24.86,Uber,debit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000261,CUST-0040,2025-02-04T15:09:00,184.72,Uber,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000594,CUST-0012,2025-02-04T20:33:00,215.92,Apple Store,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000311,CUST-0044,2025-02-05T08:19:00,111.02,Walmart,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000502,CUST-0029,2025-02-05T13:38:00,281.51,Steam,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000846,CUST-0020,2025-02-05T14:56:00,395.09,Uber,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000257,CUST-0043,2025-02-05T15:20:00,374.65,Steam,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000843,CUST-0053,2025-02-05T16:18:00,152.34,DoorDash,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000013,CUST-0024,2025-02-05T16:31:00,40.91,Walmart,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000734,CUST-0006,2025-02-05T18:57:00,303.22,Target,debit_card,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000325,CUST-0054,2025-02-06T11:19:00,140.51,Netflix,wire_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000176,CUST-0006,2025-02-06T11:19:00,387.24,Target,credit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000334,CUST-0012,2025-02-06T16:24:00,170.2,Shell Gas,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000725,CUST-0015,2025-02-06T19:16:00,365.58,Target,ach_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000720,CUST-0036,2025-02-06T22:51:00,116.89,Target,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000619,CUST-0054,2025-02-07T01:17:00,311.38,Netflix,wire_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000600,CUST-0030,2025-02-07T05:40:00,324.05,DoorDash,wire_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000794,CUST-0004,2025-02-07T06:59:00,245.73,DoorDash,ach_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000822,CUST-0060,2025-02-07T14:59:00,131.49,Netflix,ach_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000813,CUST-0018,2025-02-07T15:09:00,350.62,Amazon,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000435,CUST-0008,2025-02-07T18:37:00,235.16,Walmart,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000675,CUST-0059,2025-02-07T20:59:00,228.11,Uber,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000461,CUST-0004,2025-02-08T04:12:00,140.35,Apple Store,debit_card,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000377,CUST-0024,2025-02-08T05:59:00,384.34,Netflix,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000294,CUST-0059,2025-02-08T07:12:00,249.81,Uber,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000097,CUST-0035,2025-02-08T08:52:00,61.18,Target,ach_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000278,CUST-0045,2025-02-08T09:24:00,77.63,Apple Store,debit_card,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000190,CUST-0017,2025-02-08T17:46:00,245.51,Walmart,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000769,CUST-0043,2025-02-08T22:21:00,362.32,Amazon,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000179,CUST-0015,2025-02-09T02:18:00,338.55,Netflix,credit_card,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000218,CUST-0054,2025-02-09T09:10:00,68.98,Uber,ach_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000149,CUST-0043,2025-02-09T21:59:00,192.34,Walmart,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000066,CUST-0015,2025-02-09T22:13:00,30.37,Uber,wire_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000574,CUST-0016,2025-02-10T02:17:00,312.97,DoorDash,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000354,CUST-0057,2025-02-10T08:05:00,263.56,Walmart,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000550,CUST-0014,2025-02-10T11:38:00,288.33,Best Buy,wire_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000016,CUST-0008,2025-02-10T14:00:00,381.76,Netflix,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000223,CUST-0005,2025-02-10T14:26:00,196.28,Uber,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000871,CUST-0031,2025-02-10T16:03:00,159.6,Shell Gas,wire_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000487,CUST-0001,2025-02-10T16:54:00,190.37,Target,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000643,CUST-0033,2025-02-10T17:38:00,179.99,Uber,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000157,CUST-0057,2025-02-10T19:03:00,2.09,Unknown Merchant LLC,gift_card,Unregistered Device,"Toronto, CA",43.65,-79.38,"New York, US",True,location_mismatch
+TXN-000186,CUST-0019,2025-02-11T08:28:00,362.6,DoorDash,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000009,CUST-0035,2025-02-11T14:24:00,111.63,Best Buy,ach_transfer,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000018,CUST-0010,2025-02-11T17:49:00,369.36,Shell Gas,ach_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000421,CUST-0011,2025-02-11T23:04:00,221.08,Uber,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000355,CUST-0043,2025-02-12T01:25:00,252.11,DoorDash,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000264,CUST-0037,2025-02-12T10:54:00,210.53,Best Buy,wire_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000818,CUST-0019,2025-02-12T19:59:00,68.51,Steam,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000322,CUST-0043,2025-02-12T20:39:00,22.5,Uber,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000727,CUST-0031,2025-02-13T09:49:00,142.7,Target,credit_card,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000781,CUST-0049,2025-02-14T10:04:00,1.56,GlobalGiftCards,digital_wallet,Unregistered Device,"Chicago, US",41.88,-87.63,"Los Angeles, US",True,high_value_anomaly
+TXN-000398,CUST-0025,2025-02-14T11:13:00,363.78,Steam,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000547,CUST-0038,2025-02-14T12:41:00,154.51,Walmart,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000167,CUST-0010,2025-02-14T19:09:00,305.29,Target,wire_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000055,CUST-0044,2025-02-14T19:36:00,123.88,Amazon,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000785,CUST-0027,2025-02-14T19:44:00,19.86,Apple Store,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000731,CUST-0035,2025-02-14T21:42:00,35.77,Apple Store,credit_card,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000866,CUST-0044,2025-02-15T12:38:00,3652.66,Unknown Merchant LLC,gift_card,Unregistered Device,"Los Angeles, US",34.05,-118.24,"London, UK",True,high_value_anomaly
+TXN-000641,CUST-0037,2025-02-15T17:47:00,225.47,Shell Gas,ach_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000462,CUST-0021,2025-02-16T02:31:00,136.39,Uber,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000480,CUST-0024,2025-02-16T03:25:00,163.1,Steam,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000742,CUST-0060,2025-02-16T14:32:00,172.53,DoorDash,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000336,CUST-0032,2025-02-17T10:53:00,183.15,Uber,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000680,CUST-0046,2025-02-17T12:31:00,192.17,Best Buy,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000855,CUST-0024,2025-02-17T14:43:00,383.31,Uber,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000591,CUST-0040,2025-02-17T15:27:00,88.16,Uber,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000290,CUST-0047,2025-02-17T17:41:00,383.11,Amazon,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000137,CUST-0004,2025-02-18T03:54:00,330.56,Best Buy,credit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000659,CUST-0028,2025-02-18T10:22:00,239.58,Steam,debit_card,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000112,CUST-0060,2025-02-18T22:15:00,230.86,DoorDash,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000272,CUST-0023,2025-02-18T23:48:00,49.57,Shell Gas,credit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000888,CUST-0016,2025-02-19T00:15:00,319.83,Apple Store,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000512,CUST-0050,2025-02-19T09:28:00,75.08,Target,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000795,CUST-0009,2025-02-19T20:22:00,390.34,Uber,debit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000444,CUST-0059,2025-02-20T08:23:00,330.28,DoorDash,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000396,CUST-0002,2025-02-20T20:28:00,324.67,Uber,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000219,CUST-0055,2025-02-20T20:35:00,1952.69,QuickCash Wire,digital_wallet,Unregistered Device,"Sao Paulo, BR",-23.55,-46.63,"London, UK",True,card_testing
+TXN-000693,CUST-0008,2025-02-21T00:39:00,307.33,Apple Store,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000389,CUST-0018,2025-02-21T04:49:00,309.21,Target,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000780,CUST-0015,2025-02-21T13:21:00,4.93,QuickCash Wire,gift_card,Unregistered Device,"Moscow, RU",55.75,37.62,"Los Angeles, US",True,high_value_anomaly
+TXN-000879,CUST-0024,2025-02-21T15:40:00,339.7,Netflix,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000021,CUST-0049,2025-02-21T22:19:00,162.6,Apple Store,wire_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000344,CUST-0051,2025-02-22T01:36:00,143.57,Shell Gas,debit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000463,CUST-0001,2025-02-23T05:36:00,306.97,Walmart,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000622,CUST-0034,2025-02-23T15:24:00,274.17,Uber,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000709,CUST-0036,2025-02-23T18:43:00,136.03,Walmart,debit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000008,CUST-0011,2025-02-23T21:17:00,282.22,Shell Gas,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000663,CUST-0031,2025-02-23T23:34:00,3.19,QuickCash Wire,digital_wallet,Unknown Device,"Sao Paulo, BR",-23.55,-46.63,"Los Angeles, US",True,account_takeover
+TXN-000330,CUST-0025,2025-02-24T06:17:00,3959.77,QuickCash Wire,gift_card,Unregistered Device,"Dubai, AE",25.2,55.27,"New York, US",True,location_mismatch
+TXN-000447,CUST-0055,2025-02-24T07:41:00,93.92,Steam,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000094,CUST-0049,2025-02-24T08:42:00,37.07,Target,credit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000356,CUST-0046,2025-02-24T15:04:00,57.42,Netflix,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000618,CUST-0010,2025-02-25T10:26:00,4.2,CryptoExchangeX,gift_card,Unregistered Device,"Toronto, CA",43.65,-79.38,"Chicago, US",True,account_takeover
+TXN-000649,CUST-0026,2025-02-25T23:04:00,290.81,Target,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000797,CUST-0011,2025-02-26T09:38:00,66.93,Target,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000405,CUST-0049,2025-02-26T18:54:00,393.15,Uber,debit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000213,CUST-0051,2025-02-27T03:12:00,317.87,Apple Store,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000671,CUST-0036,2025-02-27T04:21:00,359.38,Walmart,wire_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000548,CUST-0025,2025-02-27T16:25:00,144.39,Apple Store,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000130,CUST-0005,2025-02-27T21:46:00,271.39,Netflix,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000856,CUST-0028,2025-02-28T13:07:00,305.76,Walmart,wire_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000817,CUST-0011,2025-02-28T15:23:00,388.44,Target,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000404,CUST-0050,2025-03-01T05:06:00,102.9,Steam,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000383,CUST-0060,2025-03-01T17:22:00,256.2,Uber,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000865,CUST-0017,2025-03-01T20:08:00,16.74,Walmart,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000259,CUST-0042,2025-03-02T01:42:00,51.7,Target,wire_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000535,CUST-0009,2025-03-02T03:18:00,249.71,Uber,wire_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000712,CUST-0006,2025-03-02T11:28:00,332.64,Best Buy,ach_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000895,CUST-0052,2025-03-02T13:13:00,61.99,Best Buy,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000894,CUST-0032,2025-03-02T19:07:00,310.41,Uber,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000228,CUST-0033,2025-03-03T06:37:00,144.39,Steam,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000319,CUST-0009,2025-03-03T08:42:00,65.89,DoorDash,credit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000488,CUST-0049,2025-03-03T10:17:00,24.89,Netflix,wire_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000729,CUST-0026,2025-03-03T19:15:00,221.44,DoorDash,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000519,CUST-0043,2025-03-03T20:39:00,367.85,Amazon,ach_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000196,CUST-0051,2025-03-03T23:42:00,4.09,GlobalGiftCards,digital_wallet,Unregistered Device,"Chicago, US",41.88,-87.63,"Chicago, US",True,location_mismatch
+TXN-000138,CUST-0004,2025-03-04T04:50:00,228.01,Netflix,debit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000164,CUST-0028,2025-03-04T13:37:00,163.18,DoorDash,ach_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000288,CUST-0025,2025-03-04T15:35:00,263.57,Steam,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000012,CUST-0010,2025-03-05T23:35:00,217.9,DoorDash,wire_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000850,CUST-0031,2025-03-06T01:04:00,124.15,Walmart,credit_card,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000534,CUST-0019,2025-03-06T03:12:00,291.61,Uber,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000052,CUST-0058,2025-03-07T01:45:00,177.24,Netflix,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000255,CUST-0047,2025-03-07T22:11:00,10.56,Steam,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000050,CUST-0002,2025-03-08T05:37:00,385.2,Amazon,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000323,CUST-0007,2025-03-08T07:32:00,3936.78,Unknown Merchant LLC,gift_card,Unknown Device,"Toronto, CA",43.65,-79.38,"New York, US",True,card_testing
+TXN-000428,CUST-0012,2025-03-09T14:29:00,109.04,Shell Gas,credit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000331,CUST-0013,2025-03-09T21:55:00,198.35,Shell Gas,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000374,CUST-0018,2025-03-09T22:36:00,252.88,Apple Store,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000540,CUST-0058,2025-03-09T23:56:00,252.51,Amazon,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000258,CUST-0016,2025-03-10T10:19:00,235.07,Amazon,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000665,CUST-0051,2025-03-11T01:29:00,263.63,Walmart,wire_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000065,CUST-0046,2025-03-11T10:20:00,357.75,Target,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000602,CUST-0039,2025-03-11T14:49:00,345.81,Shell Gas,wire_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000247,CUST-0013,2025-03-11T17:44:00,112.29,Shell Gas,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000764,CUST-0041,2025-03-12T13:44:00,361.84,Steam,debit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000718,CUST-0013,2025-03-12T17:20:00,310.25,Steam,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000625,CUST-0001,2025-03-12T18:07:00,161.34,Amazon,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000004,CUST-0045,2025-03-13T04:13:00,383.1,Walmart,credit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000243,CUST-0013,2025-03-13T17:19:00,93.82,Steam,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000852,CUST-0055,2025-03-13T18:22:00,144.12,Shell Gas,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000617,CUST-0012,2025-03-14T08:08:00,287.5,Best Buy,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000858,CUST-0032,2025-03-14T14:38:00,295.79,Best Buy,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000662,CUST-0056,2025-03-15T00:21:00,279.05,Steam,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000125,CUST-0054,2025-03-15T07:38:00,321.76,Best Buy,ach_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000345,CUST-0021,2025-03-16T09:36:00,110.6,Walmart,debit_card,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000467,CUST-0053,2025-03-16T14:46:00,3.1,Unknown Merchant LLC,gift_card,Unknown Device,"Chicago, US",41.88,-87.63,"London, UK",True,high_value_anomaly
+TXN-000381,CUST-0001,2025-03-16T18:50:00,125.04,Best Buy,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000088,CUST-0007,2025-03-17T07:23:00,75.88,Netflix,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000477,CUST-0030,2025-03-17T08:29:00,24.78,Amazon,ach_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000312,CUST-0028,2025-03-18T15:50:00,35.38,Best Buy,wire_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000880,CUST-0019,2025-03-18T18:25:00,322.82,Walmart,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000093,CUST-0029,2025-03-18T18:27:00,125.63,Amazon,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000439,CUST-0022,2025-03-19T09:17:00,337.92,Best Buy,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000786,CUST-0041,2025-03-19T11:26:00,6.81,Best Buy,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000222,CUST-0019,2025-03-19T15:15:00,322.85,Steam,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000450,CUST-0017,2025-03-19T21:33:00,330.6,Shell Gas,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000869,CUST-0043,2025-03-19T22:10:00,199.13,Steam,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000898,CUST-0046,2025-03-20T00:41:00,386.89,Amazon,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000779,CUST-0041,2025-03-20T03:29:00,3367.15,Unknown Merchant LLC,digital_wallet,Unregistered Device,"Los Angeles, US",34.05,-118.24,"Chicago, US",True,card_testing
+TXN-000086,CUST-0045,2025-03-20T08:14:00,52.66,Uber,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000307,CUST-0007,2025-03-20T14:23:00,305.73,Target,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000076,CUST-0038,2025-03-21T18:43:00,4613.71,QuickCash Wire,wire_transfer,Unregistered Device,"Los Angeles, US",34.05,-118.24,"New York, US",True,location_mismatch
+TXN-000361,CUST-0023,2025-03-22T04:15:00,114.4,Best Buy,ach_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000169,CUST-0056,2025-03-22T04:28:00,31.97,Steam,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000390,CUST-0011,2025-03-22T13:07:00,216.69,Apple Store,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000478,CUST-0024,2025-03-22T13:47:00,50.78,Amazon,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000225,CUST-0033,2025-03-23T07:29:00,53.4,Best Buy,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000244,CUST-0045,2025-03-23T15:22:00,226.39,Steam,credit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000516,CUST-0005,2025-03-23T16:14:00,383.01,Walmart,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000406,CUST-0012,2025-03-23T23:44:00,146.72,Amazon,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000224,CUST-0021,2025-03-23T23:55:00,141.42,Target,ach_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000104,CUST-0006,2025-03-24T03:49:00,164.65,Amazon,wire_transfer,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000284,CUST-0059,2025-03-24T09:24:00,189.17,Steam,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000250,CUST-0049,2025-03-24T09:41:00,28.37,Shell Gas,debit_card,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000145,CUST-0005,2025-03-24T19:09:00,30.94,Shell Gas,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000392,CUST-0014,2025-03-25T04:05:00,285.91,DoorDash,credit_card,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000163,CUST-0008,2025-03-25T05:51:00,379.31,Uber,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000434,CUST-0036,2025-03-25T08:33:00,185.97,Shell Gas,wire_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000726,CUST-0051,2025-03-25T14:31:00,16.95,Walmart,ach_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000732,CUST-0038,2025-03-25T17:06:00,329.7,Steam,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000203,CUST-0021,2025-03-25T21:18:00,126.07,DoorDash,debit_card,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000524,CUST-0002,2025-03-26T01:05:00,33.93,Steam,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000479,CUST-0043,2025-03-26T11:57:00,177.9,Steam,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000116,CUST-0042,2025-03-26T21:54:00,215.78,Apple Store,credit_card,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000165,CUST-0048,2025-03-27T05:04:00,206.64,Netflix,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000723,CUST-0040,2025-03-27T06:45:00,304.57,Walmart,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000710,CUST-0018,2025-03-28T12:40:00,216.04,Shell Gas,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000878,CUST-0045,2025-03-28T15:32:00,325.53,Target,ach_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000721,CUST-0020,2025-03-28T17:28:00,25.04,Apple Store,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000776,CUST-0003,2025-03-28T23:02:00,165.18,Netflix,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000357,CUST-0001,2025-03-29T03:55:00,2573.72,CryptoExchangeX,digital_wallet,Unknown Device,"London, UK",51.51,-0.13,"New York, US",True,account_takeover
+TXN-000492,CUST-0042,2025-03-29T11:52:00,26.44,Apple Store,ach_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000324,CUST-0045,2025-03-30T00:30:00,46.3,Walmart,credit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000122,CUST-0005,2025-03-30T18:19:00,257.38,Steam,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000166,CUST-0058,2025-03-31T23:52:00,259.95,Best Buy,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000151,CUST-0043,2025-04-01T21:48:00,172.06,Steam,ach_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000840,CUST-0041,2025-04-02T01:18:00,120.21,Netflix,debit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000350,CUST-0041,2025-04-02T02:50:00,216.1,DoorDash,debit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000648,CUST-0007,2025-04-02T04:08:00,1912.95,GlobalGiftCards,wire_transfer,Unknown Device,"London, UK",51.51,-0.13,"New York, US",True,card_testing
+TXN-000607,CUST-0002,2025-04-02T10:55:00,4.9,QuickCash Wire,digital_wallet,Unknown Device,"Sao Paulo, BR",-23.55,-46.63,"New York, US",True,card_testing
+TXN-000874,CUST-0028,2025-04-02T13:22:00,27.3,Best Buy,debit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000527,CUST-0045,2025-04-02T16:06:00,119.49,Shell Gas,credit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000456,CUST-0059,2025-04-02T16:19:00,338.94,Target,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000698,CUST-0030,2025-04-03T01:05:00,308.56,Uber,wire_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000690,CUST-0046,2025-04-03T02:33:00,284.38,Shell Gas,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000178,CUST-0033,2025-04-03T09:11:00,380.71,Apple Store,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000207,CUST-0050,2025-04-03T12:36:00,17.79,Apple Store,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000231,CUST-0037,2025-04-03T17:18:00,34.05,Apple Store,ach_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000807,CUST-0040,2025-04-04T05:41:00,3146.92,QuickCash Wire,digital_wallet,Unknown Device,"Chicago, US",41.88,-87.63,"New York, US",True,account_takeover
+TXN-000542,CUST-0042,2025-04-04T12:14:00,357.12,Steam,debit_card,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000632,CUST-0053,2025-04-04T14:00:00,311.49,DoorDash,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000136,CUST-0018,2025-04-05T06:28:00,1.94,GlobalGiftCards,digital_wallet,Unregistered Device,"Los Angeles, US",34.05,-118.24,"London, UK",True,location_mismatch
+TXN-000156,CUST-0030,2025-04-05T09:46:00,133.13,Shell Gas,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000349,CUST-0045,2025-04-05T14:31:00,134.28,Walmart,wire_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000214,CUST-0024,2025-04-05T14:51:00,393.29,Shell Gas,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000465,CUST-0035,2025-04-06T00:57:00,132.27,Best Buy,credit_card,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000132,CUST-0053,2025-04-06T03:43:00,97.36,Shell Gas,ach_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000295,CUST-0051,2025-04-06T12:29:00,228.18,Steam,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000445,CUST-0044,2025-04-06T15:38:00,4.84,GlobalGiftCards,gift_card,Unregistered Device,"Dubai, AE",25.2,55.27,"London, UK",True,high_value_anomaly
+TXN-000513,CUST-0048,2025-04-07T01:27:00,115.25,Target,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000269,CUST-0056,2025-04-07T12:05:00,274.68,Target,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000645,CUST-0037,2025-04-07T17:59:00,299.11,Apple Store,wire_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000047,CUST-0051,2025-04-08T01:54:00,190.92,Apple Store,ach_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000651,CUST-0047,2025-04-08T02:49:00,27.09,Uber,wire_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000593,CUST-0036,2025-04-08T06:09:00,321.01,Apple Store,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000833,CUST-0013,2025-04-08T09:35:00,198.78,Shell Gas,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000739,CUST-0041,2025-04-08T12:24:00,176.9,Target,wire_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000245,CUST-0037,2025-04-08T12:52:00,141.33,Steam,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000184,CUST-0050,2025-04-08T16:33:00,170.37,Best Buy,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000120,CUST-0006,2025-04-08T19:43:00,100.13,Target,debit_card,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000306,CUST-0006,2025-04-08T22:50:00,255.39,Uber,ach_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000175,CUST-0007,2025-04-09T09:16:00,290.87,Target,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000201,CUST-0048,2025-04-09T10:11:00,201.0,Uber,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000740,CUST-0009,2025-04-09T11:53:00,169.81,Target,debit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000123,CUST-0055,2025-04-09T15:06:00,98.7,Uber,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000226,CUST-0007,2025-04-09T19:26:00,1842.74,GlobalGiftCards,wire_transfer,Unregistered Device,"Moscow, RU",55.75,37.62,"New York, US",True,high_value_anomaly
+TXN-000430,CUST-0036,2025-04-10T16:26:00,3.75,Unknown Merchant LLC,gift_card,Unregistered Device,"Dubai, AE",25.2,55.27,"Chicago, US",True,account_takeover
+TXN-000685,CUST-0048,2025-04-10T16:48:00,1.2,GlobalGiftCards,gift_card,Unknown Device,"Toronto, CA",43.65,-79.38,"New York, US",True,device_anomaly
+TXN-000735,CUST-0029,2025-04-10T19:36:00,181.63,Uber,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000716,CUST-0047,2025-04-10T22:55:00,2993.85,GlobalGiftCards,gift_card,Unregistered Device,"Dubai, AE",25.2,55.27,"London, UK",True,account_takeover
+TXN-000766,CUST-0060,2025-04-11T05:41:00,199.36,Netflix,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000329,CUST-0041,2025-04-12T00:47:00,247.57,Apple Store,wire_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000199,CUST-0060,2025-04-12T17:30:00,105.06,Steam,ach_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000517,CUST-0027,2025-04-14T02:22:00,92.37,Uber,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000437,CUST-0003,2025-04-14T04:39:00,245.42,Amazon,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000864,CUST-0043,2025-04-14T15:32:00,115.16,Walmart,credit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000541,CUST-0053,2025-04-14T18:13:00,362.99,Steam,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000054,CUST-0043,2025-04-14T22:18:00,223.99,DoorDash,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000107,CUST-0036,2025-04-15T02:14:00,4.65,QuickCash Wire,gift_card,Unregistered Device,"Los Angeles, US",34.05,-118.24,"Chicago, US",True,location_mismatch
+TXN-000174,CUST-0059,2025-04-15T10:43:00,241.16,Walmart,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000115,CUST-0001,2025-04-15T20:09:00,34.56,Uber,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000677,CUST-0057,2025-04-16T09:28:00,299.52,Target,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000708,CUST-0030,2025-04-16T23:03:00,334.87,Shell Gas,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000108,CUST-0033,2025-04-17T15:30:00,101.27,Target,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000378,CUST-0015,2025-04-17T23:20:00,112.15,Shell Gas,ach_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000418,CUST-0025,2025-04-18T05:56:00,168.54,Uber,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000202,CUST-0052,2025-04-19T02:27:00,242.97,Netflix,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000341,CUST-0035,2025-04-19T03:47:00,332.88,Steam,credit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000267,CUST-0038,2025-04-19T11:44:00,1067.79,GlobalGiftCards,gift_card,Unregistered Device,"Toronto, CA",43.65,-79.38,"New York, US",True,high_value_anomaly
+TXN-000889,CUST-0036,2025-04-19T20:57:00,19.62,Steam,debit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000193,CUST-0046,2025-04-20T00:39:00,144.36,DoorDash,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000537,CUST-0052,2025-04-20T05:00:00,128.72,DoorDash,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000859,CUST-0019,2025-04-20T06:54:00,32.5,Uber,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000805,CUST-0034,2025-04-20T08:44:00,4773.6,GlobalGiftCards,digital_wallet,Unregistered Device,"Los Angeles, US",34.05,-118.24,"London, UK",True,account_takeover
+TXN-000828,CUST-0010,2025-04-20T11:24:00,152.27,Uber,ach_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000464,CUST-0040,2025-04-20T12:27:00,386.3,Amazon,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000699,CUST-0053,2025-04-20T17:04:00,1.54,Unknown Merchant LLC,digital_wallet,Unregistered Device,"Moscow, RU",55.75,37.62,"London, UK",True,high_value_anomaly
+TXN-000799,CUST-0018,2025-04-20T23:55:00,1835.95,CryptoExchangeX,gift_card,Unregistered Device,"Dubai, AE",25.2,55.27,"London, UK",True,account_takeover
+TXN-000849,CUST-0050,2025-04-21T01:12:00,47.59,Shell Gas,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000868,CUST-0049,2025-04-21T03:24:00,4.41,CryptoExchangeX,wire_transfer,Unregistered Device,"Toronto, CA",43.65,-79.38,"Los Angeles, US",True,card_testing
+TXN-000658,CUST-0005,2025-04-21T10:43:00,370.03,Walmart,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000025,CUST-0007,2025-04-21T11:27:00,167.39,Walmart,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000757,CUST-0010,2025-04-22T00:18:00,371.25,DoorDash,ach_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000069,CUST-0032,2025-04-22T15:01:00,158.6,Target,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000412,CUST-0011,2025-04-22T20:31:00,261.43,Netflix,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000484,CUST-0008,2025-04-23T01:04:00,108.34,Amazon,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000099,CUST-0033,2025-04-23T02:38:00,20.75,Uber,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000820,CUST-0021,2025-04-23T08:23:00,77.88,Amazon,ach_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000314,CUST-0052,2025-04-23T10:27:00,327.11,Target,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000528,CUST-0019,2025-04-23T12:25:00,329.74,Apple Store,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000353,CUST-0060,2025-04-23T14:00:00,396.78,Best Buy,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000173,CUST-0003,2025-04-23T14:33:00,211.49,Uber,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000682,CUST-0012,2025-04-23T19:31:00,276.71,Best Buy,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000774,CUST-0006,2025-04-23T23:12:00,60.28,Amazon,debit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000326,CUST-0023,2025-04-23T23:44:00,183.72,Steam,credit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000621,CUST-0025,2025-04-24T07:47:00,397.84,Apple Store,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000440,CUST-0020,2025-04-24T10:17:00,292.88,Walmart,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000338,CUST-0027,2025-04-24T15:10:00,37.65,Best Buy,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000084,CUST-0042,2025-04-25T00:05:00,121.22,Best Buy,ach_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000265,CUST-0006,2025-04-25T01:29:00,57.12,Apple Store,credit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000204,CUST-0045,2025-04-25T01:46:00,348.66,Shell Gas,wire_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000432,CUST-0008,2025-04-25T05:10:00,389.01,Target,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000544,CUST-0049,2025-04-25T05:11:00,228.71,Target,wire_transfer,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000063,CUST-0054,2025-04-25T05:47:00,345.29,Steam,debit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000521,CUST-0033,2025-04-25T15:02:00,122.09,Uber,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000821,CUST-0023,2025-04-25T17:10:00,215.79,Amazon,wire_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000187,CUST-0059,2025-04-26T11:59:00,15.53,DoorDash,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000095,CUST-0011,2025-04-26T22:38:00,1.13,Unknown Merchant LLC,wire_transfer,Unregistered Device,"Lagos, NG",6.52,3.38,"New York, US",True,high_value_anomaly
+TXN-000684,CUST-0034,2025-04-27T01:56:00,398.36,Netflix,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000292,CUST-0001,2025-04-27T11:03:00,249.04,Apple Store,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000148,CUST-0027,2025-04-27T12:26:00,293.2,DoorDash,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000608,CUST-0012,2025-04-27T20:47:00,256.16,DoorDash,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000198,CUST-0005,2025-04-28T01:18:00,84.63,Amazon,ach_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000313,CUST-0039,2025-04-28T03:08:00,125.34,Uber,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000121,CUST-0030,2025-04-28T08:42:00,8.71,Steam,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000589,CUST-0008,2025-04-28T10:44:00,8.33,DoorDash,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000668,CUST-0012,2025-04-28T17:59:00,286.43,Best Buy,ach_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000386,CUST-0045,2025-04-28T23:05:00,234.4,Target,wire_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000834,CUST-0032,2025-04-29T07:01:00,317.53,Steam,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000027,CUST-0028,2025-04-29T07:55:00,369.69,Netflix,credit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000227,CUST-0032,2025-04-30T15:56:00,126.87,Walmart,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000835,CUST-0041,2025-05-01T03:41:00,268.04,DoorDash,debit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000555,CUST-0029,2025-05-01T15:10:00,91.65,Shell Gas,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000101,CUST-0049,2025-05-01T16:41:00,179.68,Target,wire_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000262,CUST-0045,2025-05-01T17:51:00,267.32,Best Buy,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000877,CUST-0018,2025-05-01T18:01:00,2.51,CryptoExchangeX,gift_card,Unregistered Device,"Moscow, RU",55.75,37.62,"London, UK",True,account_takeover
+TXN-000778,CUST-0032,2025-05-01T19:02:00,100.86,Amazon,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000236,CUST-0046,2025-05-02T00:23:00,135.84,DoorDash,ach_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000823,CUST-0042,2025-05-02T09:48:00,392.37,Target,wire_transfer,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000831,CUST-0010,2025-05-02T16:21:00,31.12,DoorDash,credit_card,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000085,CUST-0043,2025-05-02T17:33:00,140.78,Uber,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000655,CUST-0009,2025-05-02T18:47:00,24.48,Steam,credit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000059,CUST-0003,2025-05-02T19:54:00,308.55,DoorDash,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000074,CUST-0010,2025-05-02T21:07:00,227.77,Apple Store,ach_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000626,CUST-0038,2025-05-02T22:38:00,66.22,Best Buy,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000057,CUST-0044,2025-05-02T23:10:00,265.25,Netflix,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000238,CUST-0047,2025-05-03T05:33:00,3.48,QuickCash Wire,wire_transfer,Unregistered Device,"Chicago, US",41.88,-87.63,"London, UK",True,card_testing
+TXN-000588,CUST-0034,2025-05-03T17:02:00,203.48,Target,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000320,CUST-0029,2025-05-03T18:25:00,216.08,Netflix,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000791,CUST-0011,2025-05-05T16:07:00,32.99,Apple Store,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000616,CUST-0018,2025-05-06T06:20:00,12.66,Netflix,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000827,CUST-0033,2025-05-06T10:38:00,244.01,Uber,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000289,CUST-0047,2025-05-06T14:10:00,294.45,Target,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000867,CUST-0019,2025-05-06T16:16:00,219.26,Netflix,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000316,CUST-0048,2025-05-06T18:50:00,100.76,Steam,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000860,CUST-0001,2025-05-06T21:06:00,161.57,Walmart,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000252,CUST-0054,2025-05-07T05:59:00,300.86,Amazon,credit_card,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000382,CUST-0024,2025-05-07T06:46:00,360.68,Target,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000103,CUST-0022,2025-05-07T09:42:00,378.35,Amazon,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000857,CUST-0008,2025-05-07T11:45:00,118.87,Walmart,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000060,CUST-0046,2025-05-07T12:15:00,63.29,Walmart,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000285,CUST-0024,2025-05-08T14:06:00,322.11,Uber,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000192,CUST-0008,2025-05-08T19:34:00,11.49,Shell Gas,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000490,CUST-0029,2025-05-08T23:41:00,12.02,DoorDash,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000460,CUST-0031,2025-05-09T03:55:00,273.88,Steam,wire_transfer,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000172,CUST-0021,2025-05-09T04:03:00,182.96,Walmart,debit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000714,CUST-0052,2025-05-09T04:12:00,139.35,Netflix,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000549,CUST-0057,2025-05-09T04:28:00,70.41,Netflix,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000670,CUST-0016,2025-05-09T08:51:00,29.49,DoorDash,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000402,CUST-0023,2025-05-09T10:24:00,111.82,Uber,debit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000809,CUST-0023,2025-05-09T21:27:00,114.47,Uber,ach_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000170,CUST-0038,2025-05-10T02:19:00,1.15,CryptoExchangeX,digital_wallet,Unregistered Device,"Lagos, NG",6.52,3.38,"New York, US",True,card_testing
+TXN-000498,CUST-0043,2025-05-10T04:31:00,6.71,Netflix,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000152,CUST-0023,2025-05-10T06:09:00,264.41,Walmart,ach_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000110,CUST-0022,2025-05-10T08:52:00,6.01,Shell Gas,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000078,CUST-0043,2025-05-10T20:21:00,10.0,Apple Store,credit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000737,CUST-0038,2025-05-11T12:54:00,2.18,CryptoExchangeX,digital_wallet,Unregistered Device,"Sao Paulo, BR",-23.55,-46.63,"New York, US",True,card_testing
+TXN-000573,CUST-0003,2025-05-11T16:44:00,96.51,Amazon,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000667,CUST-0015,2025-05-11T22:06:00,362.03,Shell Gas,credit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000473,CUST-0054,2025-05-11T23:39:00,51.51,Walmart,wire_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000109,CUST-0013,2025-05-11T23:56:00,58.92,Steam,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000532,CUST-0058,2025-05-12T04:10:00,77.68,Steam,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000105,CUST-0027,2025-05-13T11:39:00,3977.06,QuickCash Wire,gift_card,Unknown Device,"London, UK",51.51,-0.13,"New York, US",True,device_anomaly
+TXN-000485,CUST-0043,2025-05-13T16:44:00,281.73,DoorDash,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000581,CUST-0027,2025-05-13T17:00:00,281.82,Best Buy,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000614,CUST-0028,2025-05-13T19:51:00,279.1,Steam,ach_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000798,CUST-0006,2025-05-14T15:55:00,398.29,Apple Store,wire_transfer,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000372,CUST-0032,2025-05-14T16:50:00,329.89,Target,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000810,CUST-0029,2025-05-15T03:30:00,285.38,Steam,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000142,CUST-0009,2025-05-15T03:47:00,30.11,Uber,credit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000194,CUST-0043,2025-05-15T11:04:00,381.59,Netflix,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000639,CUST-0053,2025-05-16T01:46:00,32.8,Walmart,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000146,CUST-0025,2025-05-16T09:29:00,204.69,Walmart,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000119,CUST-0028,2025-05-16T13:36:00,274.31,Target,debit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000854,CUST-0011,2025-05-18T00:46:00,43.98,Netflix,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000628,CUST-0042,2025-05-18T03:08:00,197.7,Netflix,ach_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000777,CUST-0044,2025-05-18T04:47:00,233.84,Amazon,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000339,CUST-0003,2025-05-18T09:10:00,313.39,Apple Store,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000436,CUST-0051,2025-05-18T11:56:00,167.3,Apple Store,wire_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000270,CUST-0008,2025-05-18T12:33:00,55.3,Amazon,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000111,CUST-0056,2025-05-18T15:22:00,136.31,DoorDash,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000080,CUST-0040,2025-05-18T15:29:00,177.05,Steam,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000281,CUST-0055,2025-05-18T23:53:00,80.24,DoorDash,credit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000028,CUST-0004,2025-05-19T00:05:00,370.91,Target,wire_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000073,CUST-0031,2025-05-19T01:22:00,1741.73,QuickCash Wire,wire_transfer,Unregistered Device,"New York, US",40.71,-74.01,"Los Angeles, US",True,card_testing
+TXN-000814,CUST-0027,2025-05-19T04:30:00,141.95,Amazon,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000274,CUST-0026,2025-05-19T06:48:00,346.17,Target,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000609,CUST-0059,2025-05-19T07:51:00,40.37,Uber,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000423,CUST-0047,2025-05-19T08:42:00,116.2,Walmart,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000401,CUST-0041,2025-05-20T00:24:00,313.86,Apple Store,wire_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000003,CUST-0046,2025-05-20T13:14:00,182.44,Amazon,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000475,CUST-0019,2025-05-21T15:58:00,87.04,Uber,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000015,CUST-0034,2025-05-22T00:43:00,289.69,Steam,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000539,CUST-0050,2025-05-22T03:11:00,259.99,Steam,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000043,CUST-0054,2025-05-22T04:27:00,55.34,Uber,credit_card,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000006,CUST-0060,2025-05-22T09:53:00,253.31,Shell Gas,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000293,CUST-0002,2025-05-22T13:00:00,3.89,Unknown Merchant LLC,wire_transfer,Unregistered Device,"New York, US",40.71,-74.01,"New York, US",True,account_takeover
+TXN-000503,CUST-0046,2025-05-22T20:13:00,84.35,Steam,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000217,CUST-0057,2025-05-22T20:37:00,76.88,DoorDash,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000233,CUST-0051,2025-05-23T11:48:00,61.99,Netflix,wire_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000277,CUST-0041,2025-05-23T15:03:00,389.05,Netflix,ach_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000567,CUST-0012,2025-05-23T15:16:00,395.46,Uber,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000308,CUST-0012,2025-05-23T17:32:00,166.18,Walmart,ach_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000328,CUST-0036,2025-05-24T13:29:00,96.58,Target,debit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000036,CUST-0030,2025-05-25T03:04:00,217.37,Steam,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000317,CUST-0024,2025-05-25T06:37:00,398.92,Netflix,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000407,CUST-0037,2025-05-25T06:53:00,395.26,Netflix,ach_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000702,CUST-0060,2025-05-25T15:33:00,293.03,Apple Store,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000595,CUST-0017,2025-05-26T01:25:00,44.1,Amazon,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000375,CUST-0004,2025-05-26T05:23:00,67.14,Shell Gas,credit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000098,CUST-0039,2025-05-26T09:28:00,54.12,DoorDash,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000301,CUST-0011,2025-05-26T12:43:00,359.13,DoorDash,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000870,CUST-0032,2025-05-26T21:31:00,265.73,Shell Gas,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000011,CUST-0005,2025-05-26T22:20:00,88.99,DoorDash,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000592,CUST-0018,2025-05-27T04:36:00,275.97,Steam,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000657,CUST-0032,2025-05-27T06:35:00,248.32,Best Buy,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000583,CUST-0023,2025-05-27T08:11:00,379.11,Apple Store,debit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000531,CUST-0008,2025-05-27T19:25:00,4.79,GlobalGiftCards,wire_transfer,Unregistered Device,"London, UK",51.51,-0.13,"New York, US",True,device_anomaly
+TXN-000636,CUST-0013,2025-05-27T20:53:00,158.5,Netflix,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000505,CUST-0036,2025-05-27T21:45:00,169.9,Steam,wire_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000577,CUST-0030,2025-05-28T00:16:00,74.14,Walmart,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000838,CUST-0024,2025-05-28T00:54:00,107.52,Amazon,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000744,CUST-0027,2025-05-28T11:02:00,391.4,Apple Store,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000782,CUST-0029,2025-05-29T01:08:00,44.49,DoorDash,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000749,CUST-0004,2025-05-29T05:36:00,25.39,Shell Gas,credit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000127,CUST-0051,2025-05-29T11:46:00,56.91,Uber,wire_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000837,CUST-0039,2025-05-29T15:36:00,177.25,Apple Store,credit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000171,CUST-0033,2025-05-29T17:50:00,296.87,Apple Store,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000863,CUST-0049,2025-05-29T18:17:00,303.74,Uber,wire_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000287,CUST-0036,2025-05-29T23:26:00,121.6,Uber,debit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000803,CUST-0055,2025-05-30T00:29:00,188.19,DoorDash,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000455,CUST-0025,2025-05-30T22:36:00,327.33,Best Buy,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000300,CUST-0002,2025-05-31T04:48:00,329.17,Walmart,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000851,CUST-0059,2025-05-31T06:11:00,269.89,Walmart,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000557,CUST-0060,2025-06-01T02:14:00,154.39,Walmart,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000114,CUST-0009,2025-06-01T10:55:00,44.64,Walmart,wire_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000862,CUST-0013,2025-06-02T12:07:00,96.98,Apple Store,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000159,CUST-0003,2025-06-03T01:00:00,85.75,Target,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000309,CUST-0036,2025-06-03T10:55:00,157.17,DoorDash,wire_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000493,CUST-0036,2025-06-03T15:45:00,264.58,Walmart,credit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000631,CUST-0018,2025-06-03T17:10:00,32.21,Apple Store,ach_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000743,CUST-0015,2025-06-04T00:36:00,201.77,Netflix,ach_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000075,CUST-0050,2025-06-05T19:47:00,288.75,Steam,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000206,CUST-0002,2025-06-05T21:50:00,178.08,Walmart,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000637,CUST-0004,2025-06-05T22:04:00,10.17,Apple Store,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000683,CUST-0026,2025-06-05T23:52:00,155.25,DoorDash,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000686,CUST-0011,2025-06-06T01:44:00,209.2,Apple Store,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000634,CUST-0050,2025-06-06T09:20:00,166.87,Walmart,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000359,CUST-0034,2025-06-06T20:10:00,178.84,Target,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000672,CUST-0034,2025-06-06T20:43:00,94.83,Shell Gas,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000143,CUST-0029,2025-06-07T01:46:00,314.37,Steam,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000409,CUST-0001,2025-06-07T06:51:00,56.54,Uber,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000559,CUST-0012,2025-06-07T19:02:00,351.71,Netflix,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000399,CUST-0057,2025-06-07T19:39:00,102.08,Apple Store,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000235,CUST-0021,2025-06-07T23:53:00,123.2,Netflix,wire_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000627,CUST-0032,2025-06-08T10:59:00,388.01,Amazon,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000787,CUST-0034,2025-06-08T11:55:00,305.65,Netflix,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000181,CUST-0054,2025-06-09T05:46:00,177.88,Uber,debit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000070,CUST-0059,2025-06-09T17:01:00,363.24,Shell Gas,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000220,CUST-0010,2025-06-09T23:57:00,244.03,Amazon,credit_card,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000885,CUST-0060,2025-06-10T01:33:00,84.26,Target,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000348,CUST-0037,2025-06-10T13:24:00,183.54,DoorDash,ach_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000804,CUST-0051,2025-06-10T14:45:00,255.19,DoorDash,ach_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000425,CUST-0019,2025-06-10T19:30:00,83.87,Best Buy,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000023,CUST-0001,2025-06-11T01:14:00,1.13,QuickCash Wire,gift_card,Unregistered Device,"Los Angeles, US",34.05,-118.24,"New York, US",True,device_anomaly
+TXN-000117,CUST-0040,2025-06-11T21:58:00,2006.99,CryptoExchangeX,gift_card,Unregistered Device,"Singapore, SG",1.35,103.82,"New York, US",True,high_value_anomaly
+TXN-000079,CUST-0028,2025-06-12T14:45:00,65.43,Netflix,ach_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000335,CUST-0028,2025-06-12T17:44:00,368.07,Netflix,debit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000511,CUST-0054,2025-06-12T22:45:00,260.81,Netflix,debit_card,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000554,CUST-0039,2025-06-13T00:56:00,289.22,Walmart,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000256,CUST-0012,2025-06-13T12:52:00,173.94,Walmart,wire_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000572,CUST-0050,2025-06-13T15:28:00,9.23,Steam,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000364,CUST-0008,2025-06-13T19:04:00,213.67,Uber,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000216,CUST-0009,2025-06-14T02:28:00,189.0,Uber,debit_card,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000177,CUST-0020,2025-06-14T10:52:00,55.48,Walmart,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000185,CUST-0056,2025-06-14T15:55:00,151.63,Netflix,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000221,CUST-0006,2025-06-14T18:16:00,4.07,CryptoExchangeX,gift_card,Unregistered Device,"Dubai, AE",25.2,55.27,"Los Angeles, US",True,card_testing
+TXN-000268,CUST-0050,2025-06-14T23:41:00,385.69,DoorDash,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000363,CUST-0048,2025-06-15T01:50:00,359.68,Apple Store,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000802,CUST-0023,2025-06-15T02:01:00,194.51,Target,wire_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000772,CUST-0026,2025-06-15T02:23:00,3045.43,QuickCash Wire,wire_transfer,Unknown Device,"Toronto, CA",43.65,-79.38,"New York, US",True,card_testing
+TXN-000133,CUST-0059,2025-06-15T02:40:00,330.42,DoorDash,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000836,CUST-0032,2025-06-15T07:01:00,52.15,Apple Store,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000296,CUST-0042,2025-06-16T01:05:00,165.08,Netflix,wire_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000598,CUST-0037,2025-06-16T17:11:00,391.85,Uber,ach_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000565,CUST-0007,2025-06-16T18:16:00,108.21,DoorDash,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000689,CUST-0017,2025-06-16T22:50:00,69.78,Walmart,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000422,CUST-0046,2025-06-17T05:38:00,4536.96,QuickCash Wire,gift_card,Unregistered Device,"Moscow, RU",55.75,37.62,"London, UK",True,card_testing
+TXN-000229,CUST-0039,2025-06-17T21:30:00,117.87,Walmart,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000788,CUST-0030,2025-06-18T06:17:00,25.96,Target,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000536,CUST-0029,2025-06-18T09:44:00,235.75,Shell Gas,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000034,CUST-0040,2025-06-18T18:36:00,211.5,Best Buy,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000717,CUST-0007,2025-06-18T23:19:00,13.88,Best Buy,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000773,CUST-0003,2025-06-19T06:19:00,279.87,Uber,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000007,CUST-0046,2025-06-19T07:49:00,2015.43,GlobalGiftCards,gift_card,Unknown Device,"Los Angeles, US",34.05,-118.24,"London, UK",True,location_mismatch
+TXN-000451,CUST-0001,2025-06-19T11:35:00,260.7,Steam,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000305,CUST-0012,2025-06-19T12:05:00,310.01,Best Buy,credit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000411,CUST-0024,2025-06-19T12:37:00,44.91,Uber,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000241,CUST-0036,2025-06-19T15:33:00,153.85,Apple Store,ach_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000664,CUST-0025,2025-06-19T16:02:00,105.91,Steam,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000276,CUST-0057,2025-06-19T16:14:00,168.36,Amazon,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000429,CUST-0010,2025-06-20T03:05:00,268.92,DoorDash,debit_card,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000053,CUST-0024,2025-06-20T10:39:00,129.0,Steam,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000642,CUST-0044,2025-06-20T13:56:00,46.12,Netflix,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000062,CUST-0009,2025-06-20T16:35:00,240.2,Shell Gas,wire_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000789,CUST-0032,2025-06-21T01:03:00,259.72,Best Buy,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000899,CUST-0045,2025-06-21T07:16:00,223.33,Uber,credit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000161,CUST-0033,2025-06-21T11:04:00,161.84,DoorDash,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000033,CUST-0005,2025-06-22T07:25:00,52.36,Best Buy,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000806,CUST-0033,2025-06-22T11:56:00,25.37,Uber,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000100,CUST-0002,2025-06-22T18:37:00,380.56,Shell Gas,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000811,CUST-0040,2025-06-22T22:51:00,391.34,Best Buy,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000508,CUST-0007,2025-06-22T23:35:00,346.61,DoorDash,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000736,CUST-0037,2025-06-23T09:58:00,377.62,Uber,credit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000792,CUST-0027,2025-06-23T10:14:00,312.7,Best Buy,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000486,CUST-0031,2025-06-23T20:24:00,63.72,Shell Gas,credit_card,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000538,CUST-0054,2025-06-23T23:21:00,351.76,Apple Store,ach_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000352,CUST-0051,2025-06-24T01:02:00,44.33,Amazon,credit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000897,CUST-0035,2025-06-24T07:17:00,352.38,Uber,wire_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000044,CUST-0058,2025-06-24T07:42:00,45.6,DoorDash,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000566,CUST-0040,2025-06-24T12:48:00,85.46,Netflix,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000433,CUST-0028,2025-06-24T13:12:00,3.51,CryptoExchangeX,wire_transfer,Unregistered Device,"Moscow, RU",55.75,37.62,"Los Angeles, US",True,device_anomaly
+TXN-000014,CUST-0041,2025-06-24T13:38:00,30.09,Shell Gas,wire_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000232,CUST-0053,2025-06-24T19:07:00,55.82,DoorDash,ach_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000679,CUST-0039,2025-06-25T00:22:00,36.39,Target,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000091,CUST-0005,2025-06-25T01:09:00,63.93,Steam,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000299,CUST-0003,2025-06-25T08:57:00,219.5,Target,ach_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000706,CUST-0050,2025-06-25T10:21:00,2463.41,GlobalGiftCards,gift_card,Unregistered Device,"Chicago, US",41.88,-87.63,"New York, US",True,device_anomaly
+TXN-000510,CUST-0027,2025-06-25T10:35:00,26.25,Best Buy,wire_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000733,CUST-0005,2025-06-25T19:49:00,328.85,Apple Store,credit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000395,CUST-0053,2025-06-25T20:41:00,38.2,Steam,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000040,CUST-0046,2025-06-25T20:54:00,109.27,Steam,credit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000745,CUST-0008,2025-06-26T02:09:00,293.42,Steam,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000438,CUST-0057,2025-06-26T07:03:00,299.57,Uber,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000647,CUST-0002,2025-06-26T08:58:00,223.7,Shell Gas,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000507,CUST-0010,2025-06-26T09:13:00,302.67,Uber,wire_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000705,CUST-0001,2025-06-26T09:16:00,317.13,Steam,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000343,CUST-0052,2025-06-26T11:55:00,285.75,Target,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000771,CUST-0001,2025-06-26T15:07:00,229.06,Uber,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000611,CUST-0031,2025-06-26T15:48:00,193.44,DoorDash,ach_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000417,CUST-0017,2025-06-27T02:22:00,106.38,Amazon,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000839,CUST-0021,2025-06-27T04:22:00,69.51,Uber,wire_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000315,CUST-0021,2025-06-27T06:30:00,129.1,Uber,ach_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000861,CUST-0010,2025-06-27T18:06:00,297.87,Walmart,ach_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000730,CUST-0022,2025-06-27T18:27:00,314.8,Shell Gas,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000819,CUST-0012,2025-06-27T21:50:00,65.63,Walmart,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000561,CUST-0024,2025-06-28T16:27:00,95.65,DoorDash,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000061,CUST-0015,2025-06-28T16:29:00,24.84,Walmart,wire_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000297,CUST-0004,2025-06-29T05:05:00,202.44,Uber,credit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000321,CUST-0051,2025-06-29T17:38:00,257.08,Walmart,debit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000414,CUST-0047,2025-06-29T18:25:00,4373.18,GlobalGiftCards,digital_wallet,Unregistered Device,"Chicago, US",41.88,-87.63,"London, UK",True,high_value_anomaly
+TXN-000650,CUST-0053,2025-06-29T18:52:00,363.52,Steam,credit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000410,CUST-0002,2025-06-30T04:49:00,48.81,Uber,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000263,CUST-0034,2025-06-30T11:04:00,367.31,Amazon,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000113,CUST-0021,2025-06-30T12:24:00,395.42,Apple Store,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000042,CUST-0048,2025-06-30T13:35:00,8.82,Target,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000210,CUST-0017,2025-06-30T14:13:00,398.56,Apple Store,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000630,CUST-0058,2025-06-30T14:35:00,2037.8,GlobalGiftCards,gift_card,Unregistered Device,"Dubai, AE",25.2,55.27,"London, UK",True,device_anomaly
+TXN-000318,CUST-0047,2025-07-01T06:28:00,320.09,DoorDash,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000703,CUST-0057,2025-07-01T09:12:00,5.62,Apple Store,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000504,CUST-0059,2025-07-01T20:11:00,204.04,Walmart,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000431,CUST-0026,2025-07-02T01:32:00,230.63,Shell Gas,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000449,CUST-0052,2025-07-02T22:41:00,113.77,Uber,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000215,CUST-0005,2025-07-03T23:30:00,212.65,Shell Gas,credit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000676,CUST-0036,2025-07-04T03:11:00,130.45,Amazon,ach_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000271,CUST-0020,2025-07-04T17:27:00,215.11,Best Buy,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000302,CUST-0051,2025-07-05T02:32:00,299.46,Amazon,credit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000640,CUST-0034,2025-07-05T07:34:00,157.21,Netflix,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000024,CUST-0014,2025-07-05T18:36:00,191.71,DoorDash,debit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000135,CUST-0027,2025-07-06T04:56:00,168.88,Apple Store,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000051,CUST-0039,2025-07-06T10:27:00,244.45,Walmart,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000230,CUST-0009,2025-07-06T11:48:00,164.29,DoorDash,credit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000830,CUST-0019,2025-07-06T13:46:00,359.09,Shell Gas,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000629,CUST-0052,2025-07-07T06:01:00,277.25,Target,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000466,CUST-0044,2025-07-07T07:14:00,3712.8,GlobalGiftCards,wire_transfer,Unknown Device,"Los Angeles, US",34.05,-118.24,"London, UK",True,account_takeover
+TXN-000654,CUST-0010,2025-07-07T12:28:00,3961.93,GlobalGiftCards,gift_card,Unknown Device,"London, UK",51.51,-0.13,"Chicago, US",True,high_value_anomaly
+TXN-000824,CUST-0022,2025-07-07T15:57:00,20.83,Walmart,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000800,CUST-0003,2025-07-07T16:02:00,173.15,Apple Store,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000275,CUST-0015,2025-07-07T18:20:00,233.1,Best Buy,ach_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000606,CUST-0020,2025-07-08T09:28:00,252.46,Netflix,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000613,CUST-0016,2025-07-08T20:24:00,332.23,Steam,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000371,CUST-0043,2025-07-09T05:07:00,10.0,Amazon,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000001,CUST-0041,2025-07-09T08:15:00,93.17,Netflix,credit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000457,CUST-0007,2025-07-09T08:46:00,324.3,Uber,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000150,CUST-0028,2025-07-09T11:51:00,56.4,Shell Gas,ach_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000564,CUST-0013,2025-07-10T00:36:00,3.08,GlobalGiftCards,gift_card,Unregistered Device,"London, UK",51.51,-0.13,"New York, US",True,location_mismatch
+TXN-000847,CUST-0046,2025-07-10T03:14:00,55.84,Best Buy,ach_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000669,CUST-0022,2025-07-10T05:01:00,141.98,Uber,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000458,CUST-0015,2025-07-10T09:26:00,316.3,Uber,ach_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000623,CUST-0041,2025-07-10T17:33:00,53.25,Steam,debit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000582,CUST-0006,2025-07-11T10:04:00,224.05,Apple Store,ach_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000529,CUST-0035,2025-07-11T12:50:00,320.01,Steam,debit_card,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000446,CUST-0054,2025-07-11T22:05:00,117.6,Amazon,debit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000058,CUST-0006,2025-07-12T07:43:00,127.62,Target,credit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000756,CUST-0031,2025-07-12T17:14:00,155.02,Apple Store,ach_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000518,CUST-0024,2025-07-12T19:33:00,192.57,Amazon,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000182,CUST-0029,2025-07-12T23:50:00,182.33,Best Buy,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000755,CUST-0004,2025-07-13T03:03:00,71.2,Apple Store,ach_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000283,CUST-0048,2025-07-13T15:58:00,100.82,Best Buy,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000661,CUST-0044,2025-07-13T23:54:00,38.9,Best Buy,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000072,CUST-0030,2025-07-14T12:17:00,302.04,Steam,credit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000545,CUST-0023,2025-07-14T15:14:00,1064.02,GlobalGiftCards,gift_card,Unregistered Device,"London, UK",51.51,-0.13,"Chicago, US",True,device_anomaly
+TXN-000020,CUST-0053,2025-07-14T17:49:00,1328.19,Unknown Merchant LLC,wire_transfer,Unregistered Device,"Lagos, NG",6.52,3.38,"London, UK",True,card_testing
+TXN-000168,CUST-0030,2025-07-14T18:28:00,274.05,Shell Gas,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000291,CUST-0053,2025-07-15T00:26:00,59.31,Walmart,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000605,CUST-0050,2025-07-15T02:06:00,108.67,Walmart,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000841,CUST-0050,2025-07-15T03:38:00,302.29,Uber,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000453,CUST-0013,2025-07-15T07:57:00,27.43,DoorDash,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000886,CUST-0010,2025-07-15T09:54:00,176.98,Walmart,debit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000092,CUST-0016,2025-07-15T13:38:00,240.47,Best Buy,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000587,CUST-0032,2025-07-15T16:17:00,162.16,Target,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000883,CUST-0033,2025-07-15T17:11:00,352.95,Target,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000644,CUST-0055,2025-07-15T20:27:00,331.33,Shell Gas,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000369,CUST-0026,2025-07-15T20:43:00,259.05,DoorDash,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000087,CUST-0048,2025-07-15T22:11:00,80.66,Steam,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000715,CUST-0050,2025-07-16T03:52:00,393.0,Target,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000556,CUST-0051,2025-07-16T05:39:00,265.56,Target,ach_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000872,CUST-0040,2025-07-16T09:20:00,29.26,Amazon,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000367,CUST-0041,2025-07-16T13:27:00,282.22,Netflix,debit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000064,CUST-0054,2025-07-16T16:31:00,252.57,Apple Store,credit_card,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000180,CUST-0043,2025-07-16T19:08:00,240.91,Target,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000126,CUST-0044,2025-07-16T21:43:00,336.14,Amazon,ach_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000760,CUST-0047,2025-07-17T06:33:00,138.28,Uber,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000579,CUST-0025,2025-07-17T07:48:00,139.17,Apple Store,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000049,CUST-0018,2025-07-17T08:22:00,258.39,Netflix,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000754,CUST-0049,2025-07-17T12:15:00,265.96,Best Buy,ach_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000522,CUST-0007,2025-07-17T17:34:00,7.9,Best Buy,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000242,CUST-0035,2025-07-17T23:43:00,259.11,Shell Gas,wire_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000765,CUST-0050,2025-07-18T01:24:00,4.98,Unknown Merchant LLC,wire_transfer,Unregistered Device,"Lagos, NG",6.52,3.38,"New York, US",True,device_anomaly
+TXN-000768,CUST-0037,2025-07-18T14:01:00,359.12,Amazon,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000340,CUST-0037,2025-07-18T17:52:00,396.4,Amazon,wire_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000656,CUST-0026,2025-07-18T22:08:00,306.0,Netflix,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000599,CUST-0044,2025-07-18T23:28:00,356.4,Shell Gas,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000747,CUST-0058,2025-07-19T00:30:00,184.34,Shell Gas,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000403,CUST-0002,2025-07-19T08:03:00,324.42,Netflix,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000474,CUST-0013,2025-07-19T08:53:00,211.64,Uber,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000483,CUST-0012,2025-07-19T11:39:00,16.38,Apple Store,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000448,CUST-0033,2025-07-19T21:00:00,2791.21,QuickCash Wire,gift_card,Unregistered Device,"Dubai, AE",25.2,55.27,"London, UK",True,card_testing
+TXN-000713,CUST-0012,2025-07-20T01:49:00,84.83,Apple Store,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000826,CUST-0038,2025-07-20T08:12:00,13.91,Apple Store,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000046,CUST-0048,2025-07-20T13:51:00,269.61,Steam,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000030,CUST-0017,2025-07-20T14:18:00,172.09,Apple Store,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000304,CUST-0002,2025-07-20T14:31:00,95.11,DoorDash,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000141,CUST-0001,2025-07-21T07:37:00,132.89,Steam,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000569,CUST-0014,2025-07-21T10:51:00,222.48,Target,wire_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000128,CUST-0012,2025-07-21T17:56:00,388.74,Netflix,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000056,CUST-0019,2025-07-21T18:38:00,263.61,Apple Store,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000419,CUST-0007,2025-07-21T18:41:00,304.51,Target,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000205,CUST-0018,2025-07-22T01:04:00,270.12,Uber,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000784,CUST-0027,2025-07-22T15:44:00,55.12,Steam,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000775,CUST-0032,2025-07-22T17:41:00,126.55,Apple Store,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000096,CUST-0060,2025-07-22T20:37:00,266.17,DoorDash,credit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000728,CUST-0026,2025-07-23T03:20:00,224.68,Steam,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000026,CUST-0026,2025-07-24T03:15:00,80.68,Apple Store,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000674,CUST-0038,2025-07-24T06:55:00,59.55,Target,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000842,CUST-0053,2025-07-24T09:17:00,275.75,Walmart,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000748,CUST-0027,2025-07-24T09:18:00,71.17,Steam,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000481,CUST-0045,2025-07-24T13:41:00,355.02,Walmart,debit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000533,CUST-0008,2025-07-24T18:54:00,26.48,Apple Store,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000704,CUST-0048,2025-07-24T19:26:00,168.55,Uber,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000509,CUST-0033,2025-07-24T22:18:00,278.71,DoorDash,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000759,CUST-0022,2025-07-25T03:16:00,263.47,Apple Store,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000394,CUST-0007,2025-07-25T04:07:00,9.72,Target,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000890,CUST-0002,2025-07-25T08:42:00,222.53,Apple Store,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000388,CUST-0055,2025-07-25T12:44:00,333.6,Uber,wire_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000660,CUST-0023,2025-07-25T14:39:00,62.6,Best Buy,debit_card,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000282,CUST-0056,2025-07-25T18:46:00,3620.09,CryptoExchangeX,wire_transfer,Unknown Device,"Moscow, RU",55.75,37.62,"London, UK",True,high_value_anomaly
+TXN-000694,CUST-0055,2025-07-26T00:38:00,353.67,Best Buy,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000077,CUST-0055,2025-07-26T03:50:00,393.62,Uber,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000752,CUST-0043,2025-07-26T05:16:00,314.1,Apple Store,debit_card,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000266,CUST-0036,2025-07-26T09:46:00,13.6,Amazon,debit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000790,CUST-0017,2025-07-26T14:02:00,46.25,Netflix,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000038,CUST-0040,2025-07-26T20:33:00,8.09,Steam,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000873,CUST-0054,2025-07-27T23:37:00,15.63,DoorDash,credit_card,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000413,CUST-0015,2025-07-28T05:24:00,126.2,Target,debit_card,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000337,CUST-0032,2025-07-28T12:35:00,204.65,DoorDash,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000724,CUST-0037,2025-07-28T22:29:00,43.42,Apple Store,wire_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000393,CUST-0044,2025-07-29T05:01:00,381.08,Netflix,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000882,CUST-0051,2025-07-30T09:32:00,2.73,Unknown Merchant LLC,gift_card,Unknown Device,"London, UK",51.51,-0.13,"Chicago, US",True,card_testing
+TXN-000887,CUST-0055,2025-07-30T09:41:00,68.43,Best Buy,wire_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000441,CUST-0029,2025-07-30T13:47:00,196.36,Uber,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000884,CUST-0014,2025-07-30T23:29:00,110.83,Shell Gas,wire_transfer,Android Tablet,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000491,CUST-0036,2025-07-31T02:50:00,243.66,Steam,debit_card,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000347,CUST-0010,2025-08-01T07:48:00,338.2,Apple Store,debit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000041,CUST-0006,2025-08-01T08:02:00,6.4,Steam,debit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000351,CUST-0032,2025-08-01T09:21:00,221.19,Shell Gas,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000124,CUST-0045,2025-08-01T21:25:00,113.42,Amazon,wire_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000197,CUST-0053,2025-08-01T21:29:00,392.42,Target,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000154,CUST-0039,2025-08-01T22:17:00,16.44,Steam,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000523,CUST-0056,2025-08-02T03:13:00,217.41,Walmart,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000443,CUST-0012,2025-08-02T06:53:00,27.76,Apple Store,credit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000067,CUST-0027,2025-08-02T13:24:00,4600.32,Unknown Merchant LLC,wire_transfer,Unknown Device,"Dubai, AE",25.2,55.27,"New York, US",True,location_mismatch
+TXN-000365,CUST-0009,2025-08-03T18:26:00,149.34,Apple Store,credit_card,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000596,CUST-0053,2025-08-03T20:06:00,182.69,Steam,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000825,CUST-0002,2025-08-04T07:28:00,146.17,Amazon,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000620,CUST-0012,2025-08-04T08:52:00,155.72,Walmart,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000424,CUST-0026,2025-08-04T15:09:00,26.53,DoorDash,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000816,CUST-0043,2025-08-04T17:28:00,185.91,Target,ach_transfer,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000482,CUST-0045,2025-08-05T05:06:00,169.33,Apple Store,wire_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000005,CUST-0025,2025-08-05T11:38:00,109.49,Apple Store,credit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000770,CUST-0031,2025-08-05T23:49:00,325.85,Netflix,debit_card,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000251,CUST-0035,2025-08-06T01:58:00,368.98,Target,credit_card,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000459,CUST-0038,2025-08-06T03:30:00,26.2,Shell Gas,credit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000082,CUST-0022,2025-08-06T10:11:00,2.42,GlobalGiftCards,digital_wallet,Unknown Device,"Moscow, RU",55.75,37.62,"New York, US",True,account_takeover
+TXN-000254,CUST-0057,2025-08-06T16:29:00,112.77,Uber,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000384,CUST-0049,2025-08-06T23:46:00,126.47,Netflix,debit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000603,CUST-0027,2025-08-07T00:08:00,292.47,Walmart,debit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000068,CUST-0020,2025-08-07T13:34:00,300.27,Shell Gas,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000666,CUST-0043,2025-08-07T21:23:00,346.39,Steam,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000563,CUST-0050,2025-08-08T02:18:00,241.33,DoorDash,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000751,CUST-0040,2025-08-08T08:00:00,297.86,Target,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000633,CUST-0057,2025-08-08T11:49:00,3404.83,QuickCash Wire,digital_wallet,Unknown Device,"Sao Paulo, BR",-23.55,-46.63,"New York, US",True,device_anomaly
+TXN-000900,CUST-0035,2025-08-08T14:24:00,8.11,Steam,ach_transfer,MacBook Pro,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000279,CUST-0055,2025-08-08T22:09:00,323.28,Netflix,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000342,CUST-0029,2025-08-09T02:28:00,346.79,Best Buy,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000360,CUST-0040,2025-08-09T06:05:00,359.15,Walmart,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000590,CUST-0021,2025-08-09T08:11:00,221.68,Steam,wire_transfer,Samsung Galaxy S23,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000162,CUST-0030,2025-08-09T10:36:00,174.57,DoorDash,ach_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000896,CUST-0029,2025-08-09T18:03:00,198.69,Walmart,ach_transfer,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000045,CUST-0060,2025-08-10T05:51:00,325.25,Amazon,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000711,CUST-0012,2025-08-10T09:45:00,343.84,Steam,wire_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000380,CUST-0005,2025-08-10T09:49:00,338.71,Walmart,wire_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000029,CUST-0032,2025-08-10T12:57:00,28.16,Amazon,wire_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000200,CUST-0056,2025-08-10T20:21:00,112.92,DoorDash,wire_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000568,CUST-0048,2025-08-10T21:07:00,300.39,Target,credit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000624,CUST-0024,2025-08-10T21:13:00,389.44,DoorDash,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000155,CUST-0023,2025-08-11T04:36:00,3560.85,QuickCash Wire,gift_card,Unregistered Device,"Los Angeles, US",34.05,-118.24,"Chicago, US",True,device_anomaly
+TXN-000793,CUST-0016,2025-08-11T06:24:00,357.09,Apple Store,wire_transfer,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000139,CUST-0038,2025-08-11T07:21:00,310.88,Amazon,ach_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000017,CUST-0033,2025-08-11T20:19:00,337.46,Shell Gas,debit_card,Android Tablet,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000048,CUST-0020,2025-08-12T07:14:00,14.35,DoorDash,ach_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000815,CUST-0013,2025-08-12T07:53:00,3.58,GlobalGiftCards,gift_card,Unknown Device,"Dubai, AE",25.2,55.27,"New York, US",True,card_testing
+TXN-000584,CUST-0016,2025-08-12T08:13:00,95.54,Shell Gas,ach_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000373,CUST-0009,2025-08-12T08:46:00,355.13,Uber,wire_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000829,CUST-0020,2025-08-12T17:05:00,90.2,DoorDash,wire_transfer,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000237,CUST-0051,2025-08-12T22:40:00,15.53,Steam,debit_card,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000147,CUST-0055,2025-08-13T17:46:00,346.87,Apple Store,debit_card,MacBook Pro,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000358,CUST-0007,2025-08-14T09:08:00,156.17,Target,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000416,CUST-0021,2025-08-15T02:52:00,285.04,Apple Store,credit_card,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000746,CUST-0034,2025-08-16T19:05:00,1829.97,GlobalGiftCards,digital_wallet,Unregistered Device,"Sao Paulo, BR",-23.55,-46.63,"London, UK",True,account_takeover
+TXN-000553,CUST-0041,2025-08-17T18:09:00,27.09,Target,wire_transfer,Windows Laptop,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000763,CUST-0052,2025-08-18T03:44:00,77.78,Apple Store,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000812,CUST-0006,2025-08-18T05:18:00,383.51,Walmart,debit_card,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000495,CUST-0045,2025-08-18T05:31:00,60.48,Walmart,ach_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000260,CUST-0044,2025-08-18T22:49:00,127.84,Steam,ach_transfer,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000379,CUST-0008,2025-08-19T01:11:00,93.16,Amazon,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000310,CUST-0050,2025-08-19T17:57:00,397.13,Shell Gas,debit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000183,CUST-0052,2025-08-20T06:23:00,272.93,Apple Store,wire_transfer,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000248,CUST-0016,2025-08-20T16:14:00,1.21,Unknown Merchant LLC,wire_transfer,Unregistered Device,"Moscow, RU",55.75,37.62,"New York, US",True,high_value_anomaly
+TXN-000558,CUST-0013,2025-08-21T16:43:00,170.82,Shell Gas,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000673,CUST-0028,2025-08-21T19:21:00,182.42,Best Buy,debit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000562,CUST-0038,2025-08-21T22:36:00,43.6,Steam,wire_transfer,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000525,CUST-0037,2025-08-22T08:26:00,158.27,DoorDash,ach_transfer,MacBook Pro,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000129,CUST-0054,2025-08-22T15:51:00,121.58,Walmart,wire_transfer,Windows Laptop,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000832,CUST-0001,2025-08-23T08:26:00,74.08,Shell Gas,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000189,CUST-0009,2025-08-23T15:44:00,4.04,CryptoExchangeX,wire_transfer,Unregistered Device,"Toronto, CA",43.65,-79.38,"Chicago, US",True,account_takeover
+TXN-000576,CUST-0047,2025-08-23T18:22:00,142.25,Best Buy,debit_card,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000501,CUST-0027,2025-08-23T22:48:00,103.05,Uber,ach_transfer,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000530,CUST-0020,2025-08-23T23:41:00,152.39,Netflix,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000346,CUST-0049,2025-08-24T01:17:00,347.48,Target,debit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000468,CUST-0011,2025-08-24T12:01:00,95.23,Best Buy,credit_card,Samsung Galaxy S23,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000240,CUST-0033,2025-08-24T15:55:00,340.11,Target,debit_card,iPhone 14,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000032,CUST-0038,2025-08-24T16:10:00,27.47,Walmart,debit_card,Android Tablet,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000370,CUST-0004,2025-08-25T13:07:00,184.08,Amazon,ach_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000499,CUST-0054,2025-08-25T16:49:00,368.86,Shell Gas,debit_card,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000249,CUST-0001,2025-08-26T05:26:00,262.89,Apple Store,debit_card,MacBook Pro,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000019,CUST-0032,2025-08-26T11:56:00,4938.35,CryptoExchangeX,wire_transfer,Unregistered Device,"New York, US",40.71,-74.01,"New York, US",True,device_anomaly
+TXN-000497,CUST-0049,2025-08-26T20:53:00,270.5,Apple Store,wire_transfer,iPhone 14,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none
+TXN-000893,CUST-0037,2025-08-27T03:33:00,267.37,Netflix,ach_transfer,Android Tablet,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000597,CUST-0024,2025-08-27T08:22:00,12.83,Uber,debit_card,iPhone 14,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000571,CUST-0003,2025-08-27T12:39:00,264.19,Shell Gas,credit_card,Windows Laptop,"New York, US",40.71,-74.01,"New York, US",False,none
+TXN-000081,CUST-0055,2025-08-28T02:17:00,353.24,Apple Store,wire_transfer,Samsung Galaxy S23,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000415,CUST-0041,2025-08-28T15:09:00,135.81,Best Buy,ach_transfer,iPhone 14,"Chicago, US",41.88,-87.63,"Chicago, US",False,none
+TXN-000701,CUST-0047,2025-08-28T22:18:00,173.69,Steam,ach_transfer,Windows Laptop,"London, UK",51.51,-0.13,"London, UK",False,none
+TXN-000808,CUST-0042,2025-08-29T18:55:00,383.85,Best Buy,ach_transfer,Samsung Galaxy S23,"Los Angeles, US",34.05,-118.24,"Los Angeles, US",False,none

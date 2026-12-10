@@ -1,0 +1,31 @@
+# Core
+python-dotenv==1.0.1
+pandas==2.2.2
+numpy==1.26.4
+
+# Vector DB
+chromadb==0.5.5
+
+# Embeddings (OpenAI text-embedding-3-small)
+openai==1.51.0
+
+# LLM (Gemini Flash Lite 3.5)
+google-generativeai==0.8.3
+
+# PDF processing
+pypdf==4.3.1
+pdfplumber==0.11.4
+reportlab==4.2.2
+
+# Image / OCR / Vision
+pillow==10.4.0
+pytesseract==0.3.13
+
+# Text chunking utilities
+tiktoken==0.7.0
+
+# CLI / UX
+rich==13.8.1
+
+# Web UI
+streamlit==1.38.0
